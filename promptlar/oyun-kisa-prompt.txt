@@ -1,0 +1,1 @@
+Bu klasörde ay-denizi-ilk-hali.html var; onu daha önce sen yaptın. Aynı evrenin içinde gezilebilen üç boyutlu halini yap. Tek HTML dosyası olsun, çift tıklayınca çalışsın. Görsel olarak beni şaşırt.

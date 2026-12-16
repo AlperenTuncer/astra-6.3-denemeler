@@ -1,0 +1,9 @@
+Tarayıcıda çalışan 3 boyutlu bir fizik deneme alanı yap. Tek HTML dosyası olsun, çift tıklayınca çalışsın; Three.js'i CDN'den yükleyebilirsin. Fizik motorunu kendin yaz (hazır fizik kütüphanesi kullanma), başka dosya ya da görsel kullanma.
+
+İçinde gerçekten oynayabileyim: küre, kutu, silindir, tahta ve zincir gibi nesneler ekleyeyim, fareyle tutup fırlatayım, top atayım. Hazır sahneler olsun: yıkılacak bir kule, domino dizisi, rampa ve salıncak, sarkaç dizisi. Çarpışma, sürtünme, sekme, dönme ve yığılma inandırıcı olsun; nesneler iç içe geçmesin, yığınlar titremesin.
+
+Ayarlar: yer çekimi (Dünya, Ay, Jüpiter, sıfır, ters), zaman hızı (ağır çekim dahil), sekme ve sürtünme. Bir patlama ve bir rüzgâr aracı olsun. Nesne sayısı ve kare hızı ekranda görünsün; kamera fareyle dönsün ve yaklaşsın.
+
+Ses de olsun, hepsini kodla üret (Web Audio): çarpma sesi çarpışmanın şiddetine ve nesnenin türüne göre değişsin, patlama ve fırlatma efektleri, arkada sakin bir müzik. Sesi açıp kapatan bir düğme koy.
+
+Görsel olarak özenli olsun: gölgeler, malzemeler, ışık. Acele etme; bitirmeden önce kodunu baştan sona gözden geçir, hataları düzelt ve fizik davranışını en az iki tur iyileştir.

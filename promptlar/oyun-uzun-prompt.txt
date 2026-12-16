@@ -1,0 +1,22 @@
+Bu klasörde ay-denizi-ilk-hali.html var. Onu daha önce sen yaptın: "Ay Denizi" adında, beş dünyalı, seçimlerle şekillenen iki boyutlu bir müzik masalı. Önce o dosyayı oku; dünyasını, renklerini, müzik dilini ve sürprizlerini anla.
+
+Şimdi aynı evrenin içinde GEZİLEBİLEN üç boyutlu halini yap. Adı yine "Ay Denizi" olsun. Tek hedefim görsel olarak şaşırmak: açtığım ilk beş saniyede "bunu bir yapay zeka tek seferde mi yaptı?" demek istiyorum. Oynanış ikinci planda; bu bir keşif deneyimi, puan toplama oyunu değil.
+
+Ne istiyorum:
+- Birinci şahıs ya da küçük bir tekne/ışık varlığıyla serbest gezinti. Fare ile bakış, WASD ile hareket, Boşluk ile yükselme, Shift ile hızlanma. Hareket yumuşak, ağırlığı olan, süzülen bir his versin; ani durma ve titreme olmasın.
+- Yıldızların arasında gerçekten gezilebilsin: gökyüzü bir fon resmi değil, içinde uçulan bir hacim olsun. Uzak yıldızlar, yakın yıldız tozu, içinden geçilen bulutsular, derinlik hissi.
+- İlk halindeki beş dünya, gezilebilen beş ayrı bölge olsun (örneğin ay ışığıyla parlayan bir deniz, üzerinde süzülen adalar, gökyüzü). Bölgeler arası geçiş kesintisiz ya da zarif bir geçitle olsun; yükleme ekranı yok.
+- Su: yansıma, dalga, ay ışığının suda uzayan yolu. Bu sahnenin kalbi su ve ışık.
+- Işık ve atmosfer: hacimli sis, parlama (bloom), yumuşak renk geçişleri, ışık huzmeleri. Düz, tek renkli, oyuncak gibi görünen yüzeylerden kaçın.
+- Dünyada yaklaşınca tepki veren şeyler olsun: dokununca ışıldayan, ses çıkaran, açılan, peşine takılan varlıklar. En az sekiz farklı keşif.
+- Müzik ve ses kodla üretilsin (Web Audio), bulunduğum bölgeye ve yaptıklarıma göre değişsin. Ses açma/kapama olsun.
+- Mor-neon "yapay zeka görünümü"nden uzak dur. Palet: gece mavisi, ay beyazı, sıcak altın, derin turkuaz; bölgeden bölgeye ton değişsin.
+- Açılışta tek bir sade başlık ekranı, "Başla" düğmesi ve kontroller. Arayüz neredeyse görünmez olsun.
+
+Teknik:
+- Tek HTML dosyası: gezi/index.html. Çift tıklayınca çalışsın. Three.js kullanabilirsin; internetsiz çalışması için dosyaya göm.
+- Hazır model, doku ya da ses dosyası yok; her şey kodla üretilsin (shader, prosedürel geometri, prosedürel doku).
+- Orta seviye bir dizüstünde akıcı çalışsın; gerekiyorsa kaliteyi kendiliğinden ayarla.
+- Ekranı yeniden boyutlandırınca bozulmasın.
+
+Acele etme. Önce plan yap, sonra yaz, sonra en az iki tur kendi işini eleştirip görsel kaliteyi yükselt: her turda "en zayıf görünen üç şey ne" diye sor ve onları düzelt. Bana soru sorma; kararları kendin ver. Bitince ne yaptığını, kontrolleri ve doğrulayamadığın şeyleri kısaca yaz.

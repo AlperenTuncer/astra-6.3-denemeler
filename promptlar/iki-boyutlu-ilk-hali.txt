@@ -1,0 +1,5 @@
+Beni çok şaşırt. Küçük dilimi yutacağım güzellikte bir şey yap. Ne yapacağına ve nasıl yapacağına sen karar ver.
+
+Tek sınır: tarayıcıda çift tıklayınca çalışan tek bir HTML dosyası olsun. İstersen Three.js'i CDN'den yükle; başka dosya ya da görsel kullanma, her şeyi kodla üret. Ses ve müzik de olsun, onu da kodla üret.
+
+Küçük bir demo istemiyorum: birkaç dakika boyunca keşfedecek kadar derin, ilk bakışta "bunu bir yapay zeka mı yaptı" dedirtecek kadar özenli olsun. Acele etme; aklına gelen ilk fikirle yetinme, birkaç fikir düşün, en iddialısını seç, bitirmeden önce baştan sona gözden geçir ve en az iki tur iyileştir.

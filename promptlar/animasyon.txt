@@ -1,0 +1,12 @@
+12 saniyelik bir motion grafik sahnesi yap, tek HTML dosyası, 1920x1080, çift tıklayınca oynasın. Dış kütüphane ve görsel kullanma; her şeyi kodla çiz. Bir YouTube videosunun açılışı olacak kalitede olsun.
+
+Üç bölüm:
+1. (0-3,4 sn) Başlık: "Yapay zeka neden yanlış cevap verir?" "yanlış" kelimesi vurgulu.
+2. (3,4-8,2 sn) Şema: solda bir telefon, etiketi "MOBİL KOD". Ortada yapay zekayı temsil eden bir karakter telefona bakıyor. Sağda "SERVİSLER" ve "VERİTABANI"; bunlar karakterin görmediği şeyler, bu yüzden silik ya da örtülü, üstlerinde soru işareti. Telefondan karaktere bağlantı çizilir; karakterden sağdakilere giden bağlantı kopuk kalır. Küçük not: "Sadece bunu gördü".
+3. (8,2-12 sn) Sonuç cümlesi: "Eksik bağlam = kendinden emin, yanlış cevap." "yanlış cevap" vurgulu. Son bir saniye okunur kalsın.
+
+Görsel stili sen seç, ama sıradan mor-neon yapay zeka görünümünden uzak dur; kendine özgü, tutarlı bir tasarım dili kur (renk paleti, yazı tipi, doku, hareket karakteri). Nesneler sırayla girsin, çizilsin, yer değiştirsin; slayt gibi durmasın, hiçbir an ekran donuk kalmasın. Bölüm geçişleri stilin diliyle yapılsın. Yazılar taşmasın, üst üste binmesin; Türkçe karakterler doğru görünsün.
+
+Ses de olsun, kodla üret (Web Audio): girişlere, vurgulara ve geçişlere eşlik eden efektler ve kısık bir müzik. Tarayıcı sesi ancak tıklamadan sonra açıyorsa bir "başlat" ekranı koy.
+
+Acele etme; bitirmeden önce zaman çizelgesini saniye saniye gözden geçir ve en az iki tur iyileştir.
